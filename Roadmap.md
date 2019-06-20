@@ -13,4 +13,5 @@
 - Logs should be stored outside the velocity folder (added in v0.1.1)
 - A faster logging library (in progress for v0.1.2)
 - A faster json encoding and decoding library (in progress for v0.1.2)
+- Scope System
 
