@@ -9,7 +9,7 @@
 - A load balancer (in progress for v0.6.0)
 - A health service monitoring health of each service (in progress for v0.2.0)
 - A email service (in progress for v0.3.0)
-- Better folder structure (added in v0.1.1)
+- Better folder structure (in progress for v0.2.0)
 - Logs should be stored outside the velocity folder (added in v0.1.1)
 - A faster logging library (added in v0.1.2)
 - A faster json encoding and decoding library (added in v0.1.2)
