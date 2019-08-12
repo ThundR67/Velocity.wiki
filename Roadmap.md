@@ -11,5 +11,5 @@
 - A faster logging library (added in v0.1.2)
 - A faster json encoding and decoding library (added in v0.1.2)
 - Scope System (added in v0.2.0)
-- Documentations (in progress for v0.5.0)
+- Documentations (added v0.5.0)
 
